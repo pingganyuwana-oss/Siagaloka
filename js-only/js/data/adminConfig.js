@@ -1,8 +1,8 @@
-/* Daftar email Administrator (login Google).
-   HARUS SAMA dengan daftar email di Firestore Rules (fungsi isAdmin). */
+/* Daftar email Administrator */
 const ADMIN_EMAILS = [
-  // 'emailadminmu@gmail.com'
+  'admin@siagaloka.id'
 ];
+
 function isAdminEmail(email) {
   const e = (email || '').toLowerCase();
   return ADMIN_EMAILS.some(a => a.toLowerCase() === e);

@@ -20,21 +20,25 @@
       saveState(); enterApplicationFromGate(); refreshAllUI();
       showToast(`Selamat datang, ${acct.name}.`, 'success');
     }
-    function handleGateFormLogin(e) {
+    async function handleGateFormLogin(e) {
       e.preventDefault();
       const k = document.getElementById('gate-username').value.trim().toLowerCase();
-      const acct = DEMO_ACCOUNTS[k] || { name: k.split('@')[0] || 'Operator', role: k.includes('admin') ? 'Administrator' : 'Pelapor & Donatur', desc: 'Sesi aktif.' };
-      state.donations = [];
-      state.currentUser = { email: k, ...acct };
-      saveState(); enterApplicationFromGate(); refreshAllUI();
+      const passInput = document.getElementById('gate-password');
+      const pass = passInput ? passInput.value : '';
+
+      if (typeof window.signInWithEmailFirebase === 'function') {
+        await window.signInWithEmailFirebase(k, pass);
+      }
     }
-    function handleLogin(e) {
+    async function handleLogin(e) {
       e.preventDefault();
       const k = document.getElementById('login-username').value.trim().toLowerCase();
-      const acct = DEMO_ACCOUNTS[k] || { name: k.split('@')[0] || 'Operator', role: 'Administrator', desc: 'Sesi aktif.' };
-      state.donations = [];
-      state.currentUser = { email: k, ...acct };
-      saveState(); enterApplicationFromGate(); refreshAllUI(); closeModal('modal-login');
+      const passInput = document.getElementById('login-password');
+      const pass = passInput ? passInput.value : '';
+
+      if (typeof window.signInWithEmailFirebase === 'function') {
+        await window.signInWithEmailFirebase(k, pass);
+      }
     }
     function enterApplicationFromGate() {
       const g = document.getElementById('auth-gate-screen');

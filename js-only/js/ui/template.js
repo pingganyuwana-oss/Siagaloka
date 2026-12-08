@@ -59,7 +59,7 @@ document.body.insertAdjacentHTML('afterbegin', `
       <form onsubmit="handleGateFormLogin(event)" class="space-y-2.5 text-xs">
         <div>
           <label class="block text-[11px] font-semibold text-slate-300 mb-1">Email / ID Pengguna</label>
-          <input type="text" id="gate-username" required placeholder="admin@siagaloka.id" class="w-full bg-[#23150b] border border-[#77391a] rounded-xl px-3 py-2 text-xs text-white focus:border-[#dbcd0f] focus:outline-none">
+          <input type="text" id="gate-username" required placeholder="Masukkan email" class="w-full bg-[#23150b] border border-[#77391a] rounded-xl px-3 py-2 text-xs text-white focus:border-[#dbcd0f] focus:outline-none">
         </div>
         <div>
           <label class="block text-[11px] font-semibold text-slate-300 mb-1">Kata Sandi</label>
