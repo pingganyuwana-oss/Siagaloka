@@ -43,6 +43,11 @@ js-only/
 
 ## Menjalankan Secara Lokal
 
+Dikembangkan Oleh:
+1. Pinggan Marinda (123)
+2. Nashirotuz (140)
+3. Rizki Suci (131)
+4. Nadila Nurul (113)
 Karena menggunakan ES Modules dan Firebase Authentication, jalankan proyek melalui server lokal (seperti VS Code Live Server di `http://localhost:5500` atau `python3 -m http.server 5500`), lalu masuk menggunakan akun demo (`admin@siagaloka.id` / `warga@siagaloka.id`) atau akun Google[cite: 1].
 
 > **Catatan:** Data posko dan kontak bawaan bersifat simulasi, dan aturan keamanan **Firestore Security Rules** perlu dikonfigurasi sesuai kebutuhan produksi sebelum digunakan secara nyata[cite: 1].
