@@ -49,3 +49,10 @@ JavaScript yang dikirim ke browser.
 Tab Fitur Sistem hanya tersedia bagi Administrator dan dijaga juga oleh pemeriksaan akses navigasi.
 Halaman tersebut menampilkan enam kartu menu; setiap kartu membuka tampilan detail terpisah.
 Perubahan pada contoh hanya berlaku selama sesi halaman dan tidak disimpan ke Firestore.
+
+Dikembangkan Oleh :
+1. Nadila Nurul (113)
+2. Pinggan Marinda (123)
+3. Rizki Suci (131)
+4. Nashirotuz Zamanina (140)
+4. 
